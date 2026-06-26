@@ -1,0 +1,10 @@
+.git
+.gitignore
+terraform
+evidence
+README.md
+*.tfstate
+*.tfstate.backup
+.terraform
+.env
+app-source
